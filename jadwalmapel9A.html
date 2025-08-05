@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Kelas 9A</title>
+    <style>
+        :root {
+            --primary: #6C63FF;
+            --secondary: #FF6B6B;
+            --accent: #4ECDC4;
+            --dark: #3D3D3D;
+            --light: #F7F7F7;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            margin: 0;
+            padding: 20px;
+            color: var(--dark);
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: var(--primary);
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+        
+        .schedule-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+        
+        .day-card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .day-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .day-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--accent);
+            color: var(--primary);
+        }
+        
+        .subject {
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #e0e0e0;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .subject-name {
+            font-weight: 600;
+            color: var(--dark);
+        }
+        
+        .subject-time {
+            font-size: 0.85rem;
+            color: var(--secondary);
+        }
+        
+        .highlight {
+            background-color: rgba(78, 205, 196, 0.1);
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--dark);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .schedule-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>JADWAL PELAJARAN</h1>
+        <p class="subtitle">KELAS 9A - SEMESTER GANJIL 2025/2026</p>
+        
+        <div class="schedule-container">
+            <!-- Senin -->
+            <div class="day-card">
+                <div class="day-title">SENIN</div>
+                <div class="subject">
+                    <span class="subject-name">IPS</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">MTK</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">PKN</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">Istirahat</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">B.INDO</span>
+                </div>
+            </div>
+            
+            <!-- Selasa -->
+            <div class="day-card">
+                <div class="day-title">SELASA</div>
+                <div class="subject">
+                    <span class="subject-name">AGAMA</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">IPA</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">B.INGGRIS</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">PKN</span>
+                </div>
+            </div>
+            
+            <!-- Rabu -->
+            <div class="day-card">
+                <div class="day-title">RABU</div>
+                <div class="subject">
+                    <span class="subject-name">PJOK</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">BK</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">IPS</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">B.INDO</span>
+                </div>
+            </div>
+            
+            <!-- Kamis -->
+            <div class="day-card">
+                <div class="day-title">KAMIS</div>
+                <div class="subject">
+                    <span class="subject-name">SENI PRAKARYA</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">IPA</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">INFOMATIKA</span>
+                </div>
+
+                <div class="subject">
+                    <span class="subject-name">B.INGGRIS</span>
+                </div>
+            </div>
+            
+            <!-- Jumat -->
+            <div class="day-card">
+                <div class="day-title">JUMAT</div>
+                <div class="subject">
+                    <span class="subject-name">MTK</span>
+                </div>
+                <div class="subject">
+                    <span class="subject-name">INFOMATIKA</span>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Jadwal ini berlaku mulai anda di kelas 9A sampai semester 1 dan dapat berubah ketika semester 2</p>
+            <p class="highlight">Jangan lupa selalu membawa buku pelajaran sesuai jadwal!</p>
+        </div>
+    </div>
+
+    <script>
+        // Efek hover yang lebih smooth
+        document.querySelectorAll('.day-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-5px)';
+                card.style.boxShadow = '0 8px 20px rgba(0, 0, 0, 0.1)';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+                card.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.05)';
+            });
+        });
+
+        // Highlight hari ini
+        const days = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+        const today = new Date().getDay();
+        const todayIndex = today === 0 ? 6 : today - 1; // Adjust index for Sunday
+        
+        if (todayIndex < 5) { // Only highlight school days (Senin-Jumat)
+            document.querySelectorAll('.day-card')[todayIndex].style.border = '2px solid var(--accent)';
+            document.querySelectorAll('.day-title')[todayIndex].style.color = 'var(--secondary)';
+        }
+    </script>
+</body>
+</html>
